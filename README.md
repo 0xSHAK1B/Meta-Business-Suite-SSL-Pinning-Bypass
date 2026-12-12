@@ -4,16 +4,17 @@
 
 **Intercept, capture & analyze Meta Business Suite HTTPS traffic on Android — no root required**
 
-[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v575.0.0.42.106)-0668E1?style=for-the-badge&logo=meta&logoColor=white)](../../releases/latest) &nbsp; [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
+[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v582.0.0.65.208)-0668E1?style=for-the-badge&logo=meta&logoColor=white)](../../releases/latest) &nbsp; [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![Android](https://img.shields.io/badge/Android_10--14+-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64--v8a-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Meta_Business_Suite-v575.0.0.42.106-0668E1?style=flat-square&logo=meta&logoColor=white)
+![Version](https://img.shields.io/badge/Meta_Business_Suite-v582.0.0.65.208-0668E1?style=flat-square&logo=meta&logoColor=white)
 ![Root](https://img.shields.io/badge/Root-Not_Required-brightgreen?style=flat-square)
 
-<img width="578" height="1280" alt="Image" src="https://github.com/user-attachments/assets/83c62b19-dda9-4c05-89e2-ba9434d56e42" />
+<img width="1320" height="740" alt="image" src="https://github.com/user-attachments/assets/e4827c97-90a5-4d83-8954-e97f5b33e0a2" />
 
-*Live capture — Meta Business Suite Android HTTPS traffic intercepted in cleartext, v575.0.0.42.106.*
+
+*Live capture — Meta Business Suite Android HTTPS traffic intercepted in cleartext, v582.0.0.65.208.*
 
 </div>
 
@@ -28,7 +29,7 @@
 
 | App | Package | Version | ABI | Status |
 |-----|---------|:-------:|:---:|:------:|
-| Meta Business Suite for Android | `com.facebook.pages.app` | **575.0.0.42.106** | `arm64-v8a` | ✅ [**Download**](../../releases/latest) |
+| Meta Business Suite for Android | `com.facebook.pages.app` | **582.0.0.65.208** | `arm64-v8a` | ✅ [**Download**](../../releases/latest) |
 
 The patched APK lives in the [**Releases**](../../releases/latest) section. Need the newest build or another version? [Message me on Telegram](https://t.me/MUH4MM4DSH4KIB).
 
