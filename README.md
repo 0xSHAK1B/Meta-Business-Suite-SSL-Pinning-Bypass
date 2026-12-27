@@ -11,7 +11,7 @@
 ![Version](https://img.shields.io/badge/Meta_Business_Suite-v582.0.0.65.208-0668E1?style=flat-square&logo=meta&logoColor=white)
 ![Root](https://img.shields.io/badge/Root-Not_Required-brightgreen?style=flat-square)
 
-<img width="1320" height="740" alt="image" src="https://github.com/user-attachments/assets/e4827c97-90a5-4d83-8954-e97f5b33e0a2" />
+<img width="1320" height="740" alt="Meta Business Suite Android SSL pinning bypass — HTTPS traffic intercepted in cleartext" src="https://github.com/user-attachments/assets/e4827c97-90a5-4d83-8954-e97f5b33e0a2" />
 
 
 *Live capture — Meta Business Suite Android HTTPS traffic intercepted in cleartext, v582.0.0.65.208.*
